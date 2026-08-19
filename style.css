@@ -1,0 +1,108 @@
+:root {
+    --cor-principal: #740001; /* Vermelho Grifinória */
+    --cor-secundaria: #EEBA30; /* Ouro Grifinória */
+    --cor-fundo: #121212;
+    --cor-card: #1e1e1e;
+    --cor-texto: #e0e0e0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--cor-principal);
+    border-bottom: 4px solid var(--cor-secundaria);
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+header p {
+    margin: 0.5rem 0 0 0;
+    color: var(--cor-secundaria);
+    font-style: italic;
+}
+
+.container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Estilo dos Posts */
+article {
+    background-color: var(--cor-card);
+    border-left: 5px solid var(--cor-principal);
+    border-radius: 4px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+article h2 {
+    color: var(--cor-secundaria);
+    margin-top: 0;
+}
+
+.data-post {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 1rem;
+}
+
+/* Widget Interativo */
+.widget-magico {
+    background: linear-gradient(135deg, #2c1a04, #1a0f02);
+    border: 2px dashed var(--cor-secundaria);
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.btn-magico {
+    background-color: var(--cor-principal);
+    color: white;
+    border: 2px solid var(--cor-secundaria);
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-magico:hover {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-principal);
+    transform: scale(1.05);
+}
+
+#display-feitico {
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--cor-secundaria);
+    min-height: 2rem;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    color: #666;
+    font-size: 0.9rem;
+    border-top: 1px solid #222;
+}
